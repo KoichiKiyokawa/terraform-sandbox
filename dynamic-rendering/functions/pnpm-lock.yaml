@@ -190,11 +190,14 @@ importers:
         version: 5.2.6
     devDependencies:
       '@types/aws-cloudfront-function':
-        specifier: 1.0.2
-        version: 1.0.2
+        specifier: 1.0.9
+        version: 1.0.9
       '@types/aws-lambda':
-        specifier: 8.10.109
-        version: 8.10.109
+        specifier: 8.10.165
+        version: 8.10.165
+      '@types/node':
+        specifier: 26.6.12
+        version: 26.6.12
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -360,11 +363,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@types/aws-cloudfront-function@1.0.2':
-    resolution: {integrity: sha512-srgwZoYI94Pwe1/vtMANK7Z2cfuXRuLda34QlFKf5eAcrXs6goXD4gbE9Kh/RFYtg76Aoi0JBdU1xzBzxzwyUw==}
+  '@types/aws-cloudfront-function@1.0.9':
+    resolution: {integrity: sha512-RBv4h0hbSnmWI/QtnKuDTzHYV2dgEZuLkALiFP3/SDgDR14C1HYt3rn66xLiaZfgIOOBAhH5x0CbKr2HAvvc2w==}
 
-  '@types/aws-lambda@8.10.109':
-    resolution: {integrity: sha512-/ME92FneNyXQzrAfcnQQlW1XkCZGPDlpi2ao1MJwecN+6SbeonKeggU8eybv1DfKli90FAVT1MlIZVXfwVuCyg==}
+  '@types/aws-lambda@8.10.165':
+    resolution: {integrity: sha512-zV/gCSRMFsLEmU/IjbDSP62ASJYKQx2CGR1nuwUFJapA3kDYdB1xQ9JUkUDo+N0Mx9j69qTJK6i41ZpGvILvQQ==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@typescript/typescript-aix-ppc64@7.1.2':
     resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
@@ -506,6 +512,9 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+
 snapshots:
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -586,9 +595,13 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@types/aws-cloudfront-function@1.0.2': {}
+  '@types/aws-cloudfront-function@1.0.9': {}
 
-  '@types/aws-lambda@8.10.109': {}
+  '@types/aws-lambda@8.10.165': {}
+
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
 
   '@typescript/typescript-aix-ppc64@7.1.2':
     optional: true
@@ -707,3 +720,5 @@ snapshots:
       '@typescript/typescript-sunos-x64': 7.1.2
       '@typescript/typescript-win32-arm64': 7.1.2
       '@typescript/typescript-win32-x64': 7.1.2
+
+  undici-types@8.9.0: {}
