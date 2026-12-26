@@ -1,9 +1,9 @@
 <script lang="ts">
-  console.log(window.location)
+	console.log(window.location);
 </script>
 
 <svelte:head>
-  <title>{new Date().toISOString()}</title>
+	<title>{new Date().toISOString()}</title>
 </svelte:head>
 
 <h1>Welcome to SvelteKit</h1>
