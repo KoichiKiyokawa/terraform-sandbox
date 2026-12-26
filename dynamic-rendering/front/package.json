@@ -13,15 +13,17 @@
 		"deploy": "pnpm build && aws s3 sync build s3://dynamic-rendering-eoiajwofnalfn"
 	},
 	"devDependencies": {
+		"@eslint/js": "^10.0.0",
 		"@sveltejs/adapter-auto": "^10.0.0",
 		"@sveltejs/adapter-static": "^4.0.2",
 		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
-		"@typescript-eslint/eslint-plugin": "^5.45.0",
-		"@typescript-eslint/parser": "^5.45.0",
-		"eslint": "^8.28.0",
-		"eslint-config-prettier": "^8.5.0",
-		"eslint-plugin-svelte": "^2.46.1",
+		"@typescript-eslint/eslint-plugin": "^8.0.0",
+		"@typescript-eslint/parser": "^8.0.0",
+		"eslint": "^10.0.0",
+		"eslint-config-prettier": "^10.0.0",
+		"eslint-plugin-svelte": "^3.0.0",
+		"globals": "^17.0.0",
 		"prettier": "^3.10.3",
 		"prettier-plugin-svelte": "^4.2.0",
 		"svelte": "^5.63.0",
@@ -31,5 +33,5 @@
 		"vite": "^8.4.6"
 	},
 	"type": "module",
-	"packageManager": "pnpm@9.15.9"
+	"packageManager": "pnpm@12.30.1"
 }

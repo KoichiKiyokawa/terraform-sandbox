@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       isbot:
-        specifier: ^3.6.5
-        version: 3.6.5
+        specifier: ^5.0.0
+        version: 5.2.8
     devDependencies:
       '@types/aws-cloudfront-function':
         specifier: 1.0.2
@@ -194,9 +194,9 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  isbot@3.6.5:
-    resolution: {integrity: sha512-BchONELXt6yMad++BwGpa0oQxo/uD0keL7N15cYVf0A1oMIoNQ79OqeYdPMFWDrNhCqCbRuw9Y9F3QBjvAxZ5g==}
-    engines: {node: '>=12'}
+  isbot@5.2.8:
+    resolution: {integrity: sha512-OxkunC2Zmya5ekzp7kfIw+R33Nr7FZYkOrflPJpstgqUoW4ASZzN8fZnaWlEoW08w0rVq31NApzVugmEsZjVpA==}
+    engines: {node: '>=18'}
 
   typescript@4.9.4:
     resolution: {integrity: sha512-Uz+dTXYzxXXbsFpM86Wh3dKCxrQqUcVMxwU54orwlJjOpO3ao8L7j5lH+dWfTwgCwIuM9GQ2kvVotzYJMXTBZg==}
@@ -316,6 +316,6 @@ snapshots:
       '@esbuild/win32-ia32': 0.28.2
       '@esbuild/win32-x64': 0.28.2
 
-  isbot@3.6.5: {}
+  isbot@5.2.8: {}
 
   typescript@4.9.4: {}
