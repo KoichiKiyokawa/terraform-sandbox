@@ -12,7 +12,7 @@ resource "null_resource" "build-push" {
     environment = {
       NGINX_REGISTORY_URI = aws_ecr_repository.nginx.repository_url
       APP_REGISTORY_URI   = aws_ecr_repository.app.repository_url
-      AWS_REGION          = data.aws_region.current.name
+      AWS_REGION          = data.aws_region.current.region
       AWS_ACCOUNT_ID      = data.aws_caller_identity.self.account_id
     }
     on_failure = fail

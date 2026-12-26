@@ -27,7 +27,7 @@ resource "aws_ecs_task_definition" "task" {
         logDriver = "awslogs"
         options = {
           awslogs-group         = aws_cloudwatch_log_group.log-nginx.name
-          awslogs-region        = data.aws_region.current.name
+          awslogs-region        = data.aws_region.current.region
           awslogs-stream-prefix = "nginx"
         }
       }
@@ -45,7 +45,7 @@ resource "aws_ecs_task_definition" "task" {
         logDriver = "awslogs"
         options = {
           awslogs-group         = aws_cloudwatch_log_group.log-app.name
-          awslogs-region        = data.aws_region.current.name
+          awslogs-region        = data.aws_region.current.region
           awslogs-stream-prefix = "app"
         }
       }
@@ -55,8 +55,8 @@ resource "aws_ecs_task_definition" "task" {
 
 resource "aws_ecs_service" "main" {
   name            = "${local.project_name}-server"
-  cluster         = aws_ecs_cluster.cicd-bootcamp-cluster.id
-  task_definition = aws_ecs_task_definition.cicd-bootcamp-task.id
+  cluster         = aws_ecs_cluster.cluster.id
+  task_definition = aws_ecs_task_definition.task.arn
   desired_count   = 2
   launch_type     = "FARGATE"
 
