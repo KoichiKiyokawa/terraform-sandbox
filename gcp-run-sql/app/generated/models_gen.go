@@ -5,3 +5,6 @@ package generated
 type Message struct {
 	Message string `json:"message"`
 }
+
+type Query struct {
+}

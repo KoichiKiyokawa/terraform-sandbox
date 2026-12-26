@@ -20,6 +20,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@typescript-eslint/eslint-plugin": "^8.0.0",
 		"@typescript-eslint/parser": "^8.0.0",
+		"@typescript/native": "npm:typescript@^7.1.2",
 		"eslint": "^10.0.0",
 		"eslint-config-prettier": "^10.0.0",
 		"eslint-plugin-svelte": "^3.0.0",
@@ -29,7 +30,7 @@
 		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.2",
 		"tslib": "^2.4.1",
-		"typescript": "^6.0.3",
+		"typescript": "npm:@typescript/typescript6@^6.0.2",
 		"vite": "^8.4.6"
 	},
 	"type": "module",

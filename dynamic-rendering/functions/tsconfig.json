@@ -1,9 +1,10 @@
 {
   "compilerOptions": {
     "checkJs": true,
-    "target": "es5",
     "strict": true,
     "esModuleInterop": true,
-    "lib": ["es2015", "DOM"]
+    "lib": ["es2015", "DOM"],
+    "types": ["aws-cloudfront-function", "aws-lambda"],
+    "noEmit": true
   }
 }
