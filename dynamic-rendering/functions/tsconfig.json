@@ -4,7 +4,7 @@
     "strict": true,
     "esModuleInterop": true,
     "lib": ["es2015", "DOM"],
-    "types": ["aws-cloudfront-function", "aws-lambda"],
+    "types": ["aws-cloudfront-function", "aws-lambda", "node"],
     "noEmit": true
   }
 }
